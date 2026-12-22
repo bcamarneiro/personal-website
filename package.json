@@ -18,7 +18,7 @@
     "@emotion/react": "^11.10.5",
     "@emotion/styled": "^11.10.5",
     "@mdx-js/react": "^2.1.5",
-    "gatsby": "^4.24.5",
+    "gatsby": "^4.25.7",
     "gatsby-plugin-emotion": "^7.24.0",
     "gatsby-plugin-google-analytics": "^4.24.0",
     "gatsby-plugin-image": "^2.24.0",
